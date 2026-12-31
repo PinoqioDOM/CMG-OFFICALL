@@ -1,8 +1,14 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "MS Block";
+  src: url("/fonts/msblock.otf") format("opentype");
+  font-display: swap;
+}
+
 @theme {
   --color-brand: #14233c;
   --color-glow: #ffb300;
-  
   --font-sans: "Noto Sans Georgian", sans-serif;
+  --font-block: "MS Block", "Noto Sans Georgian", sans-serif;
 }

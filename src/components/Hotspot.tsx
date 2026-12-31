@@ -1,4 +1,3 @@
-// src/components/Hotspot.tsx
 import type { Complex } from "../data/complexes";
 
 interface HotspotProps {
