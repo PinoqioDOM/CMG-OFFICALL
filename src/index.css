@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #14233c;
+  --color-glow: #ffb300;
+  
+  --font-sans: "Noto Sans Georgian", sans-serif;
+}
