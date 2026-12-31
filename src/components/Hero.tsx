@@ -87,7 +87,10 @@ export default function Hero() {
       />
 
       <div className="absolute inset-x-0 bottom-0 px-[6%] pb-5 text-center drop-shadow-lg">
-        <h1 aria-label={title} className="font-block text-2xl leading-snug md:text-4xl md:leading-snug">
+        <h1
+          aria-label={title}
+          className="font-block text-2xl leading-snug md:text-4xl md:leading-snug [-webkit-text-stroke:4px_black] md:[-webkit-text-stroke:6px_black] [paint-order:stroke_fill]"
+        >
           <Typed text={title} start={reduce ? 0 : TEXT_START} />
         </h1>
       </div>
