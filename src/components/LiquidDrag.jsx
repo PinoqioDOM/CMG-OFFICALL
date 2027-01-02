@@ -572,11 +572,14 @@ export default function LiquidDrag({
           />
         </div>
       )}
-      <span
-        className="pointer-events-none absolute left-[2.4%] top-[5%] text-[clamp(12px,3cqh,22px)] [-webkit-text-stroke:4px_white] [paint-order:stroke_fill]"
-        style={{ color: item.color || '#171923', fontFamily }}
-      >
-        სერვისები
+      <span className="pointer-events-none absolute left-[2.4%] top-[5%] text-[clamp(12px,3cqh,22px)]">
+        <span
+          className="[-webkit-text-stroke:4px_white] [paint-order:stroke_fill]"
+          style={{ color: item.color || '#171923', fontFamily }}
+        >
+          სერვისები
+        </span>
+        <span className="mt-1 block h-[3px] bg-black" />
       </span>
       <span className="sr-only" aria-live="polite" aria-atomic="true">
         {index + 1} of {count}. {item.title} {item.alt}
